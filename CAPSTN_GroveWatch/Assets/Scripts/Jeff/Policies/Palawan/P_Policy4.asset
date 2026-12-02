@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fcf1225adb058ac4bb67a3fc9cd20619, type: 3}
   m_Name: P_Policy4
   m_EditorClassIdentifier: 
-  _prompt: The municipality requested a volunteer event regarding cleaning the environment.
+  _prompt: The municipality requested a volunteer event regarding cleaning the environment
   _c1: {fileID: 11400000, guid: 71928930c7bc41a458ebb24bf3bbc922, type: 2}
   _c2: {fileID: 11400000, guid: 96591814bc08397449c64eef7c5ceb46, type: 2}
   _c3: {fileID: 11400000, guid: 98e6d8316673c7b42b3f6a3fd64ddb6a, type: 2}

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 973d8dc7ae5adae48b3a9c09ad6fd2a5, type: 3}
   m_Name: B_P4C1
   m_EditorClassIdentifier: 
-  _title: Approve the funding request towards the logging operations.
+  _title: Approve the request for the logging operations
   _rep: -20
   _budget: 5000
   _cooldown: 1

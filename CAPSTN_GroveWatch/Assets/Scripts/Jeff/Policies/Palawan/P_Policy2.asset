@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P_Policy2
   m_EditorClassIdentifier: 
   _prompt: A famous tourist resort requests to expand by building a new resort that
-    requires relocating locals.
+    requires relocating locals
   _c1: {fileID: 11400000, guid: 9f047b0c9a2636b4abb6ee159027bf51, type: 2}
   _c2: {fileID: 11400000, guid: f1cdc9fe0604e4241a8a8bf35118fb68, type: 2}
   _c3: {fileID: 11400000, guid: cc88184c71d73df4e964ac763b06ef24, type: 2}

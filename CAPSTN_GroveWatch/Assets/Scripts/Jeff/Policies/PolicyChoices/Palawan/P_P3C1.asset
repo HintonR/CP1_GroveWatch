@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 973d8dc7ae5adae48b3a9c09ad6fd2a5, type: 3}
   m_Name: P_P3C1
   m_EditorClassIdentifier: 
-  _title: Send in police authorities to handle the situation.
+  _title: Send in police authorities to handle the situation
   _rep: 20
   _budget: -5000
   _cooldown: 1.25
   _effectiveness: 1
-  _tour: 0
-  _citi: 0
-  _gov: 0
+  _tour: -1
+  _citi: 3
+  _gov: 1

@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 973d8dc7ae5adae48b3a9c09ad6fd2a5, type: 3}
   m_Name: P_P3C2
   m_EditorClassIdentifier: 
-  _title: Ignore the complaints.
+  _title: Ignore the complaints
   _rep: -20
   _budget: -30000
   _cooldown: 1
   _effectiveness: 1
-  _tour: 0
-  _citi: 0
+  _tour: 1
+  _citi: -3
   _gov: -3

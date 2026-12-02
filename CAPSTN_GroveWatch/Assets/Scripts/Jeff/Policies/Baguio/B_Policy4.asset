@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fcf1225adb058ac4bb67a3fc9cd20619, type: 3}
   m_Name: B_Policy4
   m_EditorClassIdentifier: 
-  _prompt: Local officials sneak in a funding request for a small-scale logging operation.
+  _prompt: Local officials sneak in a funding request for a small-scale logging operation
   _c1: {fileID: 11400000, guid: 869735c11dbb58c44a94f2e9581da505, type: 2}
   _c2: {fileID: 11400000, guid: f6af380380fff4942b320fc30601c8c8, type: 2}
   _c3: {fileID: 11400000, guid: a89d44fa21eae374e878304bd8b9f554, type: 2}

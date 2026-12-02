@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P_Policy5
   m_EditorClassIdentifier: 
   _prompt: The municipality requested funding to acquire a tourist shuttle designed
-    to promote local commerce.
+    to promote local commerce
   _c1: {fileID: 11400000, guid: 9e6955656bef9f24aa6efec39a39d766, type: 2}
   _c2: {fileID: 11400000, guid: 0f42c5d210a0eb441b9cf61f651c1182, type: 2}
   _c3: {fileID: 11400000, guid: 6db22dfe83e5857479da787e990f45e5, type: 2}

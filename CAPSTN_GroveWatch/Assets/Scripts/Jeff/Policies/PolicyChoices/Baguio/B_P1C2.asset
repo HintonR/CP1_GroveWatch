@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 973d8dc7ae5adae48b3a9c09ad6fd2a5, type: 3}
   m_Name: B_P1C2
   m_EditorClassIdentifier: 
-  _title: Approve the Expansion Plan without oversight.
+  _title: Approve the Expansion Plan without oversight
   _rep: -30
   _budget: -20000
   _cooldown: 1.5

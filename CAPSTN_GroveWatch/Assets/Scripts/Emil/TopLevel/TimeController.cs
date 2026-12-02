@@ -10,7 +10,7 @@ public class TimeController : MonoBehaviour
     
     ServiceHub _sH;
 
-    [SerializeField] int _baseActiveEvents = 1;
+    [SerializeField] int _baseActiveEvents = 2;
     [SerializeField] int _difficultyScaler = 2;
     [SerializeField] UnitData _f, _r, _p;
     [SerializeField] int _quarterlyBudget;
@@ -112,9 +112,9 @@ public class TimeController : MonoBehaviour
             int rinc = _sH._iM.GetIncomeForUnit(_r);
             int pinc = _sH._iM.GetIncomeForUnit(_p);
             
-            finc *= _dCounter + 1;
-            rinc *= _dCounter + 1;
-            pinc *= _dCounter + 1;
+            finc *= _dCounter + 2;
+            rinc *= _dCounter + 2;
+            pinc *= _dCounter + 2;
 
             int deploymentIncentive = finc + rinc + pinc;
 

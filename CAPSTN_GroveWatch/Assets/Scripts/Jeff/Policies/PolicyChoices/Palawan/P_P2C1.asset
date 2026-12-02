@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 973d8dc7ae5adae48b3a9c09ad6fd2a5, type: 3}
   m_Name: P_P2C1
   m_EditorClassIdentifier: 
-  _title: Approve the expansion request.
+  _title: Approve the expansion request
   _rep: 0
   _budget: -5000
   _cooldown: 1
   _effectiveness: 1
   _tour: 5
-  _citi: 0
+  _citi: -2
   _gov: 0

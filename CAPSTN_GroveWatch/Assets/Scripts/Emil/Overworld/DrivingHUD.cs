@@ -31,7 +31,7 @@ public class DrivingHUD : MonoBehaviour
 
     void Start()
     {
-        if (_sH._gM._CebuWin)
+       /* if (_sH._gM._CebuWin)
             _b1.gameObject.SetActive(false);
 
         if (_sH._gM._BagiuoWin)
@@ -39,7 +39,7 @@ public class DrivingHUD : MonoBehaviour
 
         if (_sH._gM._PalawanWin)
             _b3.gameObject.SetActive(false);
-
+        */
         //progression stuff
 
         //_b2.GetComponent<Button>().interactable = _sH._gM._CebuWin;

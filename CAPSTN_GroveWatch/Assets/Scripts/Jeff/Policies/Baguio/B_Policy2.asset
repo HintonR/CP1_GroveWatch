@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: B_Policy2
   m_EditorClassIdentifier: 
   _prompt: Informal settlers protest about the removal of their settlements located
-    in the outskirts of the city.
+    in the outskirts of the city
   _c1: {fileID: 11400000, guid: d0710b2d5df49344fb171cc61291e107, type: 2}
   _c2: {fileID: 11400000, guid: 76d63c089b00de543ad9460a7beb08b0, type: 2}
   _c3: {fileID: 11400000, guid: 9dd5d6c3c20ef2c45bdbc476b845d8ee, type: 2}

@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 973d8dc7ae5adae48b3a9c09ad6fd2a5, type: 3}
   m_Name: P_P1C1
   m_EditorClassIdentifier: 
-  _title: Increase the municipal tourism investment.
+  _title: Increase the municipal tourism investment
   _rep: 0
   _budget: -5000
   _cooldown: 1
   _effectiveness: 1
   _tour: 3
-  _citi: 0
+  _citi: -1
   _gov: 0

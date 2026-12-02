@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: B_Policy3
   m_EditorClassIdentifier: 
   _prompt: Locals report about increasing cases of illegal logging of the Benguet
-    pine trees.
+    pine trees
   _c1: {fileID: 11400000, guid: 114aaf0c6e4e55d42999e32d0679e45d, type: 2}
   _c2: {fileID: 11400000, guid: 7f0e64b86418b024da0f6103ff1e585c, type: 2}
   _c3: {fileID: 11400000, guid: f7c2ba633c74d954fb32052c3f097172, type: 2}

@@ -902,7 +902,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _dayLength: 24
-  _rSpeed: 20
 --- !u!1001 &54293932
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9430,6 +9429,7 @@ MonoBehaviour:
   _moveSpeed: 45
   _bounds: {fileID: 1921213910}
   _edgeSize: 30
+  _dragSpeed: 1
 --- !u!4 &521214404 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3956000436647353175, guid: 362459dbd7240b148857733f0022e9d1, type: 3}
@@ -25366,8 +25366,9 @@ MonoBehaviour:
   _f: {fileID: 11400000, guid: ecae6e56e7bc7ea4dad305d4896dc9d5, type: 2}
   _r: {fileID: 11400000, guid: d07f2d85ece511c45b6be4e1c3214cfa, type: 2}
   _p: {fileID: 11400000, guid: a5cfc636c91b82742855ad9523460ee2, type: 2}
-  _quarterlyBudget: 10000
+  _quarterlyBudget: 9000
   _rain: {fileID: 1953401332}
+  _policyWindow: 6
   _months:
   - January
   - February
@@ -30807,14 +30808,14 @@ MonoBehaviour:
   _q2Forests:
   - {fileID: 632833067}
   - {fileID: 1974377998}
+  - {fileID: 1289038643}
   _q3Forests:
   - {fileID: 1029279683}
   - {fileID: 216428658}
-  - {fileID: 1289038643}
+  - {fileID: 1773603849}
   _q4Forests:
   - {fileID: 1063181908}
   - {fileID: 448096884}
-  - {fileID: 1773603849}
 --- !u!1 &1921213908
 GameObject:
   m_ObjectHideFlags: 0
