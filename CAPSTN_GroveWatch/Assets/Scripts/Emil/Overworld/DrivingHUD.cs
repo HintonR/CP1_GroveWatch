@@ -49,6 +49,9 @@ public class DrivingHUD : MonoBehaviour
 
         SetLocked(_b2, !_sH._gM._CebuWin);
         SetLocked(_b3, !_sH._gM._BagiuoWin);
+        MarkBeaten(_b1, _sH._gM._CebuWin);
+        MarkBeaten(_b2, _sH._gM._BagiuoWin);
+        MarkBeaten(_b3, _sH._gM._PalawanWin);
     }
     void SetLocked(GameObject b, bool locked)
     {
@@ -56,6 +59,12 @@ public class DrivingHUD : MonoBehaviour
 
         foreach (var t in b.GetComponentsInChildren<TMP_Text>(true))
             t.alpha = locked ? 0.1f : 1f;
+    }
+    void MarkBeaten(GameObject b, bool beaten)
+    {
+        if (!beaten) return;
+        foreach (var t in b.GetComponentsInChildren<TMP_Text>(true))
+            t.color = new Color(0.45f, 0.85f, 0.4f, t.alpha);
     }
     public void OpenLevelInfo()
     {
@@ -118,6 +127,8 @@ public class DrivingHUD : MonoBehaviour
 
     public void StartLevel(string levelToLoad)
     {
+        if (TransitionManager.Instance().isBusy) return; //ignore spam clicks while loading
+        _sH._aM.PlaySFX(SFX.Generic);
         Debug.Log("Load " + levelToLoad);
         _mp = 30;
         GameManager.Instance._currentLevelSceneName = levelToLoad;
